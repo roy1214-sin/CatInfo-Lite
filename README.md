@@ -1,4 +1,5 @@
-# 该仓库的CatInfo Lite将停止更新，后续的版本更迭将由[@TaffyDong](https://github.com/TaffyDong)负责，仓库地址为：[TaffyDong/CatInfo-Lite](https://github.com/TaffyDong/CatInfo-Lite)。该仓库仍将维护，但不会再添加新功能。此版本的CatInfo Lite功能已经相对完善，可满足日常使用。
+# 停更通知
+该仓库的CatInfo Lite将停止更新，后续的版本更迭将由[@TaffyDong](https://github.com/TaffyDong)负责，仓库地址为：[TaffyDong/CatInfo-Lite](https://github.com/TaffyDong/CatInfo-Lite)。该仓库仍将维护，但不会再添加新功能。此版本的CatInfo Lite功能已经相对完善，可满足日常使用。
 
 ---
 
